@@ -26,3 +26,6 @@ ext/**/mkmf.log
 ext/**/*.o
 ext/**/*.so
 
+# Local tool version manager config
+mise.toml
+
