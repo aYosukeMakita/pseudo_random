@@ -16,6 +16,17 @@ Deprecations: A deprecated feature will remain for at least one MINOR release af
 
 ## [Unreleased]
 
+## [2.1.0] - 2026-12-16
+
+### Added
+
+- Ruby 4.0 support (`required_ruby_version` is now `>= 3.1.0, < 5.0`)
+- Ruby 4.0 added to the CI matrix
+
+### Changed
+
+- Added `rake-compiler` to the development dependencies so the C++ extension is built into `lib/` by `rake compile`
+
 ## [2.0.1] - 2025-12-20
 
 ### Fixed

@@ -12,7 +12,7 @@ Gem::Specification.new do |spec|
   spec.description = 'Generates reproducible (deterministic) pseudo-random numbers and strings (hex/alphabetic/alphanumeric) from arbitrary Ruby object seeds. Not cryptographically secure.'
   spec.homepage = 'https://github.com/aYosukeMakita/pseudo_random'
   spec.license = 'MIT'
-  spec.required_ruby_version = '>= 3.1.0', '< 4.0'
+  spec.required_ruby_version = '>= 3.1.0', '< 5.0'
 
   # spec.metadata['allowed_push_host'] = 'https://rubygems.org'
 
