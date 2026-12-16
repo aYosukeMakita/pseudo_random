@@ -65,6 +65,6 @@ ensuring it works in any environment.
 
 ## Compatibility
 
-- Ruby 3.1.0 or higher
+- Ruby 3.1.0 or higher (including Ruby 4.x)
 - C++17 compatible compiler (only when using C++ extension)
 - Linux, macOS, Windows supported
